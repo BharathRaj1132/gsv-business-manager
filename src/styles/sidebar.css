@@ -1,0 +1,95 @@
+.sidebar{
+
+width:260px;
+
+background:white;
+
+border-right:1px solid var(--border);
+
+padding:24px;
+
+display:flex;
+
+flex-direction:column;
+
+box-shadow:var(--shadow);
+
+}
+
+.logo{
+
+margin-bottom:40px;
+
+}
+
+.logo h2{
+
+font-size:24px;
+
+font-weight:700;
+
+color:var(--primary);
+
+}
+
+.logo p{
+
+margin-top:4px;
+
+font-size:13px;
+
+color:gray;
+
+}
+
+.sidebar nav{
+
+display:flex;
+
+flex-direction:column;
+
+gap:10px;
+
+}
+
+.sidebar nav a{
+
+display:flex;
+
+align-items:center;
+
+gap:14px;
+
+padding:14px 16px;
+
+border-radius:12px;
+
+font-size:15px;
+
+font-weight:500;
+
+transition:.25s;
+
+}
+
+.sidebar nav a:hover{
+
+background:#EEF4FF;
+
+color:var(--primary);
+
+}
+
+.sidebar nav a.active{
+
+background:var(--primary);
+
+color:white;
+
+}
+
+.sidebar svg{
+
+font-size:20px;
+
+}
