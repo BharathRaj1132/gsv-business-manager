@@ -1,16 +1,29 @@
-import { useEffect } from "react";
-import { supabase } from "./services/supabase";
+import { Routes, Route } from "react-router-dom";
+
+import Login from "./pages/Login";
+import Dashboard from "./pages/Dashboard";
+import Batches from "./pages/Batches";
+import Customers from "./pages/Customers";
+import Payments from "./pages/Payments";
+import Expenses from "./pages/Expenses";
+import Reports from "./pages/Reports";
+import Analytics from "./pages/Analytics";
+import Settings from "./pages/Settings";
 
 function App() {
-  useEffect(() => {
-    console.log("Supabase Connected:", supabase);
-  }, []);
-
   return (
-    <div style={{ padding: "40px" }}>
-      <h1>GSV Business Manager</h1>
-      <h2>Supabase Connected Successfully 🚀</h2>
-    </div>
+    <Routes>
+      <Route path="/" element={<Login />} />
+
+      <Route path="/dashboard" element={<Dashboard />} />
+      <Route path="/batches" element={<Batches />} />
+      <Route path="/customers" element={<Customers />} />
+      <Route path="/payments" element={<Payments />} />
+      <Route path="/expenses" element={<Expenses />} />
+      <Route path="/reports" element={<Reports />} />
+      <Route path="/analytics" element={<Analytics />} />
+      <Route path="/settings" element={<Settings />} />
+    </Routes>
   );
 }
 
