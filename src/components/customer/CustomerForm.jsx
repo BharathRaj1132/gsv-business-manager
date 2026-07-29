@@ -1,4 +1,5 @@
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
+import "./customer.css";
 
 function CustomerForm({
   open,
@@ -15,12 +16,7 @@ function CustomerForm({
 
   useEffect(() => {
     if (editingCustomer) {
-      setForm({
-        customer_name: editingCustomer.customer_name || "",
-        phone: editingCustomer.phone || "",
-        gst_number: editingCustomer.gst_number || "",
-        address: editingCustomer.address || "",
-      });
+      setForm(editingCustomer);
     } else {
       setForm({
         customer_name: "",
@@ -29,7 +25,7 @@ function CustomerForm({
         address: "",
       });
     }
-  }, [editingCustomer]);
+  }, [editingCustomer, open]);
 
   function handleChange(e) {
     setForm({
@@ -52,79 +48,75 @@ function CustomerForm({
   if (!open) return null;
 
   return (
-    <div
-      style={{
-        position: "fixed",
-        inset: 0,
-        background: "rgba(0,0,0,.4)",
-        display: "flex",
-        justifyContent: "center",
-        alignItems: "center",
-      }}
-    >
-      <div
-        style={{
-          width: 450,
-          background: "#fff",
-          padding: 25,
-          borderRadius: 10,
-        }}
-      >
+    <div className="modal-overlay">
+      <div className="modal">
+
         <h2>
           {editingCustomer ? "Edit Customer" : "Add Customer"}
         </h2>
 
+        <p className="modal-subtitle">
+          Enter customer details below.
+        </p>
+
         <form onSubmit={handleSubmit}>
-          <input
-            name="customer_name"
-            placeholder="Customer Name"
-            value={form.customer_name}
-            onChange={handleChange}
-            style={{ width: "100%", marginBottom: 15 }}
-          />
 
-          <input
-            name="phone"
-            placeholder="Phone"
-            value={form.phone}
-            onChange={handleChange}
-            style={{ width: "100%", marginBottom: 15 }}
-          />
+          <div className="form-group">
+            <label>Customer Name *</label>
+            <input
+              name="customer_name"
+              value={form.customer_name}
+              onChange={handleChange}
+            />
+          </div>
 
-          <input
-            name="gst_number"
-            placeholder="GST Number"
-            value={form.gst_number}
-            onChange={handleChange}
-            style={{ width: "100%", marginBottom: 15 }}
-          />
+          <div className="form-group">
+            <label>Phone Number</label>
+            <input
+              name="phone"
+              value={form.phone}
+              onChange={handleChange}
+            />
+          </div>
 
-          <textarea
-            name="address"
-            placeholder="Address"
-            value={form.address}
-            onChange={handleChange}
-            rows={3}
-            style={{ width: "100%" }}
-          />
+          <div className="form-group">
+            <label>GST Number</label>
+            <input
+              name="gst_number"
+              value={form.gst_number}
+              onChange={handleChange}
+            />
+          </div>
 
-          <div
-            style={{
-              display: "flex",
-              justifyContent: "flex-end",
-              gap: 10,
-              marginTop: 20,
-            }}
-          >
-            <button type="button" onClick={onClose}>
+          <div className="form-group">
+            <label>Address</label>
+            <textarea
+              rows="3"
+              name="address"
+              value={form.address}
+              onChange={handleChange}
+            />
+          </div>
+
+          <div className="form-actions">
+            <button
+              type="button"
+              className="cancel-btn"
+              onClick={onClose}
+            >
               Cancel
             </button>
 
-            <button type="submit">
-              Save
+            <button
+              type="submit"
+              className="save-btn"
+            >
+              Save Customer
             </button>
           </div>
+
         </form>
+
       </div>
     </div>
   );

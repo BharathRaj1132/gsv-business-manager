@@ -12,6 +12,8 @@ import Settings from "./pages/Settings";
 import Batches from "./pages/Batches";
 import Expenses from "./pages/Expenses";
 import Invoices from "./pages/Invoices";
+import BusinessLoadDetails from "./pages/BusinessLoadDetails";
+import CustomerLedger from "./pages/CustomerLedger";
 
 function App() {
   return (
@@ -38,6 +40,11 @@ function App() {
         <Route path="/expenses" element={<Expenses />} />
 
         <Route path="/invoices" element={<Invoices />} />
+
+        <Route path="/business-load/:id" element={<BusinessLoadDetails />}/>
+        
+        <Route path="/ledger/:id" element={<CustomerLedger />}
+/>
 
       </Route>
 

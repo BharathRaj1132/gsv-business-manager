@@ -1,0 +1,90 @@
+.business-load-page {
+  padding: 30px;
+}
+
+.business-load-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.business-load-header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.business-load-header p {
+  margin-top: 6px;
+  color: #6b7280;
+}
+
+.create-load-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.create-load-btn:hover {
+  background: #1d4ed8;
+}
+
+.load-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  padding: 12px 18px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+
+.load-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.load-table-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,.05);
+}
+
+.load-table-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.load-table-card th,
+.load-table-card td {
+  padding: 18px;
+  text-align: left;
+}
+
+.load-table-card thead {
+  background: #f8fafc;
+}
+
+.load-table-card tbody tr {
+  border-top: 1px solid #e5e7eb;
+}
+
+.load-table-card tbody tr:hover {
+  background: #f9fafb;
+}
+
+.empty {
+  text-align: center;
+  padding: 50px !important;
+  color: #9ca3af;
+}

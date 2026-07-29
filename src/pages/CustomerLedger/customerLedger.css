@@ -1,0 +1,21 @@
+.delete-btn{
+
+background:#ef4444;
+
+color:white;
+
+border:none;
+
+padding:8px 10px;
+
+border-radius:8px;
+
+cursor:pointer;
+
+}
+
+.delete-btn:hover{
+
+background:#dc2626;
+
+}

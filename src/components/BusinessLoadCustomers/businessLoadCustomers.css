@@ -1,0 +1,211 @@
+/* ===========================
+   Customer Table Card
+=========================== */
+
+.customer-table-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  overflow-x: auto;
+}
+
+/* ===========================
+   Table
+=========================== */
+
+.customer-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+.customer-table thead {
+  background: #f8fafc;
+}
+
+.customer-table th {
+  text-align: left;
+  padding: 16px;
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.customer-table td {
+  padding: 18px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #1f2937;
+  font-size: 15px;
+}
+
+.customer-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.ledger-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s;
+  font-size: 14px;
+}
+
+.ledger-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ===========================
+   Empty State
+=========================== */
+
+.empty-state {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.empty-state h2 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.empty-state p {
+  color: #6b7280;
+}
+
+/* ===========================
+   Modal
+=========================== */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, .45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal {
+  background: white;
+  width: 520px;
+  max-width: 95%;
+  border-radius: 14px;
+  padding: 28px;
+  animation: popup .25s ease;
+}
+
+@keyframes popup {
+
+  from {
+    transform: scale(.9);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+}
+
+.modal h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+/* ===========================
+   Form
+=========================== */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  margin-bottom: 7px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+  outline: none;
+  transition: .25s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2563eb;
+}
+
+.form-group input:disabled {
+  background: #f3f4f6;
+  color: #111827;
+  font-weight: 600;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.cancel-btn {
+  background: #e5e7eb;
+  color: #111827;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.save-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background: #1d4ed8;
+}
+
+.cancel-btn:hover {
+  background: #d1d5db;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 768px) {
+
+  .customer-table-card {
+    padding: 15px;
+  }
+
+  .modal {
+    width: 95%;
+    padding: 20px;
+  }
+
+}

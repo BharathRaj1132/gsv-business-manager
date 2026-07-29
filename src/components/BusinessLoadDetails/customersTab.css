@@ -1,0 +1,40 @@
+.customers-tab{
+    width:100%;
+}
+
+.customers-toolbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.customers-toolbar h2{
+    margin:0;
+    font-size:24px;
+}
+
+.customers-toolbar p{
+    margin-top:5px;
+    color:#6b7280;
+}
+
+.customers-toolbar .primary-btn{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+@media(max-width:768px){
+
+.customers-toolbar{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:20px;
+
+}
+
+}
